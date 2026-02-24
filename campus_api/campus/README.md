@@ -30,7 +30,7 @@ Students can:
 
 ---
 
-# 🛠 Technology Stack
+#  Technology Stack
 
 * Backend Framework        :Django 
 * API Development          :Django REST Framework   
