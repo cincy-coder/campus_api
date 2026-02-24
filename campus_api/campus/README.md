@@ -40,12 +40,12 @@ Students can:
 
 ---
 
-# ⚙ Installation Guide
+#  Installation Guide
 
 ## Step 1: Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/campus-assignment-api.git
+git clone (https://github.com/cincy-coder/campus_api.git)
 
 cd campus-assignment-api
 ```
@@ -164,7 +164,7 @@ POST `/api/login/`
 
 ---
 
-## ➕ Create Assignment
+##  Create Assignment
 
 POST `/api/assignments/`
 
@@ -201,7 +201,7 @@ GET `/api/assignments/`
 
 ---
 
-## ✏ Update Assignment
+##  Update Assignment
 
 PUT `/api/assignments/1/`
 
@@ -239,7 +239,7 @@ Campus_Assignment_API.postman_collection.json
 
 ---
 
-# 🗄 Database
+#  Database
 
 MySQL database used
 
